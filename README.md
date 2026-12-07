@@ -5,14 +5,14 @@ private `opencode-ipv6-rotator` client. It has no keys, credentials, UUIDs, or
 server addresses.
 
 ```bash
-bash <(curl -fsSL https://cdn.jsdelivr.net/gh/akitoohashi29-blip/opencode6-install@v2/install.sh) \
+bash <(curl -fsSL https://cdn.jsdelivr.net/gh/akitoohashi29-blip/opencode6-install@v2.1/install.sh) \
   --server root@YOUR_SERVER_IP --panel-client YOUR_PANEL_CLIENT_EMAIL
 ```
 
 or, with an ssh alias from `~/.ssh/config`:
 
 ```bash
-bash <(curl -fsSL https://cdn.jsdelivr.net/gh/akitoohashi29-blip/opencode6-install@v2/install.sh) \
+bash <(curl -fsSL https://cdn.jsdelivr.net/gh/akitoohashi29-blip/opencode6-install@v2.1/install.sh) \
   --server warpserver --panel-client YOUR_PANEL_CLIENT_EMAIL
 ```
 
@@ -32,7 +32,7 @@ Then run `opencode`.
 Uninstall:
 
 ```bash
-bash <(curl -fsSL https://cdn.jsdelivr.net/gh/akitoohashi29-blip/opencode6-install@v2/install.sh) --uninstall
+bash <(curl -fsSL https://cdn.jsdelivr.net/gh/akitoohashi29-blip/opencode6-install@v2.1/install.sh) --uninstall
 ```
 
 Full documentation lives in the private main repository.

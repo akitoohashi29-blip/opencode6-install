@@ -115,7 +115,7 @@ if [ "$UNINSTALL" = "1" ]; then
   [ -r "$GUARD_ENV" ] && . "$GUARD_ENV" || true
   note "stopping the opencode-unlimited services"
   if [ -n "${OC6_REAL_OPENCODE:-}" ] && [ -x "$OC6_REAL_OPENCODE" ]; then
-    for key in HTTPS_PROXY HTTP_PROXY ALL_PROXY NO_PROXY; do
+    for key in HTTPS_PROXY HTTP_PROXY ALL_PROXY NO_PROXY no_proxy; do
       "$OC6_REAL_OPENCODE" service unset env "$key" >/dev/null 2>&1 || true
     done
   fi
@@ -962,6 +962,7 @@ if [ -n "$OC_REAL" ] && [ -x "$OC_REAL" ]; then
   "$OC_REAL" service set env HTTP_PROXY "http://127.0.0.1:$HTTP_PORT" >/dev/null 2>&1 || true
   "$OC_REAL" service set env ALL_PROXY "socks5h://127.0.0.1:$SOCKS_PORT" >/dev/null 2>&1 || true
   "$OC_REAL" service set env NO_PROXY "localhost,127.0.0.1,::1" >/dev/null 2>&1 || true
+  "$OC_REAL" service set env no_proxy "localhost,127.0.0.1,::1" >/dev/null 2>&1 || true
 fi
 
 # --- services --------------------------------------------------------------
